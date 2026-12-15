@@ -1,5 +1,17 @@
 # Decisiones de mi sitio
 
+*Emprendimiento:* Nabi Skin  
+*Fecha de entrega:* 16 de diciembre de 2026 · *Última actualización:* 15 de diciembre de 2026
+
+## ⭐ Mi tema (destacado)
+- **Tema y camino:** [Storefront](https://wordpress.org/themes/storefront/) — Camino 1: tema de WordPress (tema descargado, versión gratuita).
+- **Versión y datos del tema:** Versión `4.6.2` (actualizado el 9 de diciembre de 2025), obtenido desde el repositorio oficial de WordPress / WooCommerce (versión gratuita), con requisito mínimo de PHP `5.6.0` y sin campo oficial de "Probado hasta" publicado en su ficha. Compatible con WooCommerce y activo en producción con **WordPress 7.2**, **WooCommerce 11.3.2** y **PHP 8.4.28**, sin usar constructores visuales como Elementor ni temas/extensiones de pago.
+- **Justificación:** Elegí Storefront porque es un tema gratuito oficial para catálogo con WooCommerce, funciona para lo que necesita mi sitio de Nabi Skin y permite organizar los contenidos de mi home y prototipo de Stitch.
+- **Coherencia y actualización:** Coincide con el tema activo en producción (`Storefront`). Actualizado respecto al tema anterior tras el cambio realizado en el proyecto.
+
+
+
+
 **Emprendimiento:** Nabi Skin
 **Fecha:** 25 Noviembre · **Última corrección:** (fecha)
 
@@ -31,7 +43,7 @@ Al menos **5 plugins**, cada uno vale 2 pts. **SEO** y **contacto** son obligato
 
 ## 3. Plan del tema (5 pts)
 
-- **Nombre del tema:** Kadence
+- **Nombre del tema:** Storefront
 - **Custom o descargado:** Descargado, porque ahorra tiempo y es eficiente.
 - **Carta Gantt** del desarrollo del sitio (5 al 25 de noviembre). Puedes usar esta tabla o un diagrama Mermaid.
 
