@@ -1,5 +1,10 @@
 # Nabi Skin · Sitio WordPress
 
+## Copia de Seguridad 
+- Copia de seguridad de archivos y base de datos generada en entorno Local (respaldo.local) con BackWPup el 16 de diciembre de 2026. El archivo comprimido se mantiene resguardado en una carpeta segura local/en la nube (fuera del repositorio por seguridad y tamaño).
+
+
+
 > **Este README es tuyo.** Complétalo mientras construyes tu sitio y borra las instrucciones entre paréntesis. Las instrucciones del proyecto están en [`indicaciones/README.md`](indicaciones/README.md).
 
 - **Sitio en producción:** https://nabi-skin.infinityfree.me/
