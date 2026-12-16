@@ -13,8 +13,10 @@
 
 
 ### Sitio en producción
-- **Descripción:** Vista del sitio en producción en https://nabi-skin.infinityfree.me/ (verificada tras los ajustes y pruebas en el entorno publicado).
-- ![Sitio en producción](<img width="910" height="497" alt="sitio publicado" src="https://github.com/user-attachments/assets/fb7690cc-64c5-49ca-876c-b65827a5f9dd" />)
+- **Descripción:** Vista del sitio en producción en https://nabi-skin.infinityfree.me/?v=2 
+- ![Sitio en producción]
+- <img width="871" height="503" alt="nabi skin producción" src="https://github.com/user-attachments/assets/fcb4a299-47b5-4a3c-a903-57f6ae0a84f2" />
+
 
 
 
