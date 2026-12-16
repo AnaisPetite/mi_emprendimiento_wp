@@ -1,3 +1,4 @@
+<img width="515" height="251" alt="lighthouse" src="https://github.com/user-attachments/assets/8e2c408c-53dd-4480-b158-14be74330588" />
 ## Auditoría Lighthouse (Celulares)
 
 - **URL auditada:** https://nabi-skin.infinityfree.me/?v=2
