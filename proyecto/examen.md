@@ -16,7 +16,8 @@
 ### Sitio en producción
 - **Descripción:** Vista del sitio en producción en https://nabi-skin.infinityfree.me/?v=2 
 - Sitio en producción
-- <img width="871" height="503" alt="nabi skin producción" src="https://github.com/user-attachments/assets/fcb4a299-47b5-4a3c-a903-57f6ae0a84f2" />
+- <img width="871" height="499" alt="sitio en producción" src="https://github.com/user-attachments/assets/7bea19bd-d536-453b-a2f1-71a2ce67b5d9" />
+
 
 
 
@@ -39,4 +40,4 @@ Todas las categorías evaluadas en la vista de celulares alcanzaron valores en e
 
 ## Reflexión 
 
-Hacer el sitio de Nabi Skin me ayudó a aterrizar ideas de marca y diseño en un proyecto real, moviéndome entre el entorno local y la publicación en producción igual era medio confuso pero, en el camino aprendí a ordenar mejor la estructura del home, cuidar que se entienda qué hacemos apenas entra alguien y revisar que las imágenes, los textos y los enlaces legales del pie de página fueran lo que pidió. También me tocó resolver varios detalles prácticos, como el cómo ubicar bien dónde se edita el pie de página según el tema, sacar el respaldo y ordenar las capturas y lidiar con la caché, porque el enlace normal me está tirando a la versión antigua y solo con `?v=2` puedo ver la página actualizada, eliminé caché he intenté hacer todo lo posible por solucionarlo, pero aún así el problema persiste, debo decir que eso ha sido lo que más me frustrado en el proyecto, pero todo eso me enseñó a probar y tratar de corregir con calma en vez de asumir que todo sale bien a la primera. Al final, me quedo con una forma más clara y ordenada de armar, revisar y respaldar un sitio antes de entregarlo.
+Hacer el sitio de Nabi Skin me ayudó a aterrizar ideas de marca y diseño en un proyecto real, moviéndome entre el entorno local y la publicación en producción igual era medio confuso pero, en el camino aprendí a ordenar mejor la estructura del home, cuidar que se entienda qué hacemos apenas entra alguien y revisar que las imágenes, los textos y los enlaces legales del pie de página fueran lo que pidió. También me tocó resolver varios detalles prácticos, como el cómo ubicar bien dónde se edita el pie de página según el tema, sacar el respaldo y ordenar las capturas y lidiar con la caché, porque el enlace normal al abrirlo desde otro dispositivo o en pestaña de incognito me está tirando a la versión antigua y solo con `?v=2` puedo ver la página actualizada, eliminé caché he intenté hacer todo lo posible por solucionarlo, pero aún así el problema persiste, debo decir que eso ha sido lo que más me frustrado en el proyecto, pero todo eso me enseñó a probar y tratar de corregir con calma en vez de asumir que todo sale bien a la primera. Al final, me quedo con una forma más clara y ordenada de armar, revisar y respaldar un sitio antes de entregarlo.
