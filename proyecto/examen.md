@@ -2,7 +2,8 @@
 
 ### Prototipo de Stitch y home publicado
 - **Descripción:** Comparación entre el prototipo diseñado en Stitch y el home publicado para Nabi Skin, manteniendo la estructura de secciones y el mensaje principal de la propuesta de valor.
-- ![Prototipo de Stitch y home publicado] (<img width="495" height="1600" alt="prototipo-landing-desktop" src="https://github.com/user-attachments/assets/0870bada-3a98-4ee4-a653-94c7797eab2f" />)  <img width="910" height="497" alt="sitio publicado" src="https://github.com/user-attachments/assets/5d7d3964-f046-47da-8d0f-58c7498eab39" />
+- ![Prototipo de Stitch y home publicado] <img width="346" height="401" alt="tienda nabi" src="https://github.com/user-attachments/assets/86486fb6-6c05-403d-ada7-96c1cdb43f46" />
+  <img width="910" height="497" alt="sitio publicado" src="https://github.com/user-attachments/assets/5d7d3964-f046-47da-8d0f-58c7498eab39" />
 
 
 ### Sitio en Local
