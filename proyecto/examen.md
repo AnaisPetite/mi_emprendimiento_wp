@@ -34,4 +34,9 @@
 ### Resumen de resultados
 Todas las categorías evaluadas en la vista de celulares alcanzaron valores en el tramo verde (sobre 90 puntos), reflejando un buen desempeño general del sitio publicado para Nabi Skin considerando su entorno de alojamiento gratuito y estructura con WordPress y WooCommerce.
 
-<img width="515" height="251" alt="lighthouse" src="https://github.com/user-attachments/assets/8e2c408c-53dd-4480-b158-14be74330588" />
+<img width="515" height="251" alt="lighthouse" src="https://github.com/user-attachments/assets/8e2c408c-53dd-4480-b158-14be74330588" /> 
+
+
+## Reflexión 
+
+Hacer el sitio de Nabi Skin me ayudó a aterrizar ideas de marca y diseño en un proyecto real, moviéndome entre el entorno local y la publicación en producción igual era medio confuso pero, en el camino aprendí a ordenar mejor la estructura del home, cuidar que se entienda qué hacemos apenas entra alguien y revisar que las imágenes, los textos y los enlaces legales del pie de página fueran lo que pidió. También me tocó resolver varios detalles prácticos, como el cómo ubicar bien dónde se edita el pie de página según el tema, sacar el respaldo y ordenar las capturas y lidiar con la caché, porque el enlace normal me está tirando a la versión antigua y solo con `?v=2` puedo ver la página actualizada, eliminé caché he intenté hacer todo lo posible por solucionarlo, pero aún así el problema persiste, debo decir que eso ha sido lo que más me frustrado en el proyecto, pero todo eso me enseñó a probar y tratar de corregir con calma en vez de asumir que todo sale bien a la primera. Al final, me quedo con una forma más clara y ordenada de armar, revisar y respaldar un sitio antes de entregarlo.
